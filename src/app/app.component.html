@@ -1,0 +1,38 @@
+<div class="phone">
+
+  <!-- LIVE TIME -->
+  <div class="top-time" (click)="toggleFastTime()">
+    {{ liveTime | date:'hh:mm a' }}
+    <span class="clock-icon">🕒</span>
+  </div>
+
+  <!-- REMINDER LIST -->
+  <div class="list">
+    <div
+      class="item"
+      *ngFor="let r of reminders"
+      [class.completed]="r.completed">
+      <span>{{ r.text }}</span>
+      <span>{{ r.time }}</span>
+    </div>
+  </div>
+
+  <!-- ADD AREA -->
+  <div class="add-area">
+    <input
+      type="text"
+      placeholder="Reminder"
+      [(ngModel)]="reminderText">
+
+    <label class="time-btn">
+      ⏰
+      <input type="time" [(ngModel)]="reminderTime" hidden>
+    </label>
+  </div>
+
+  <!-- ADD BUTTON -->
+  <button class="add-reminder" (click)="addReminder()">
+    Add Reminder
+  </button>
+
+</div>

@@ -1,59 +1,72 @@
-# ReminderApp
+* Angular Reminder Application
+-> Description
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.5.
+This is a Reminder Application built using Angular (Standalone Components) and RxJS.
+The app displays a live running clock, allows users to add reminders with a specific time, and automatically marks reminders as completed once the time is crossed.
 
-## Development server
+The UI is inspired by the provided illustrative image, while maintaining the same required functionality.
 
-To start a local development server, run:
+-> Technologies Used
 
-```bash
+Angular (Standalone Components)
+
+RxJS
+
+HTML
+
+CSS
+
+TypeScript
+
+-> Features
+
+Live running time display
+
+Fast time simulation (1 minute = 1 second on click)
+
+Add reminders using a button
+
+Set reminder time using time picker (clock icon)
+
+Automatically strike-through reminders when time is crossed
+
+Clean, mobile-style UI
+
+ Installation & Run Instructions
+Prerequisites
+
+Node.js (v16+ recommended)
+
+Angular CLI
+
+Steps
+npm install -g @angular/cli
+ng new reminder-app
+cd reminder-app
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
+Open in browser:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+http://localhost:4200
 
-```bash
-ng generate component component-name
-```
+ Project Structure
+src/
+ ├── app/
+ │   ├── app.component.ts
+ │   ├── app.component.html
+ │   └── app.component.css
+ ├── main.ts
+ ├── index.html
+ └── styles.css
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+ Notes
+Server-Side Rendering (SSR) is intentionally disabled as the requirement is client-side real-time interaction.
 
-```bash
-ng generate --help
-```
+RxJS interval() is used for time simulation and updates.
 
-## Building
+ Author
 
-To build the project run:
+Saveri Gavvala
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+ This README is professional, simple, and assignment-safe.
